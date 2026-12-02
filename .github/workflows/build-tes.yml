@@ -1,11 +1,11 @@
-name: Build NekoPoi
+name: Build tes
 on:
   workflow_dispatch:
   push:
     branches: [main]
     paths:
-      - NekoPoi-v6-source.zip
-      - .github/workflows/build-nekopoi.yml
+      - tes-source.zip
+      - .github/workflows/build-tes.yml
 permissions:
   contents: read
 jobs:
@@ -21,14 +21,14 @@ jobs:
       - uses: android-actions/setup-android@v4
         with:
           packages: platforms;android-35
-      - name: Build the NekoPoi extension
+      - name: Build extension
         run: |
-          unzip -q NekoPoi-v6-source.zip -d nekopoi-src
-          cd nekopoi-src
-          bash ./gradlew :NekopoiProvider:make --no-daemon
-          unzip -t NekopoiProvider/build/NekopoiProvider.cs3
+          unzip -q tes-source.zip -d tes-src
+          cd tes-src
+          bash ./gradlew :tes:make --no-daemon
+          unzip -t tes/build/tes.cs3
       - uses: actions/upload-artifact@v4
         with:
-          name: NekopoiProvider-v6
-          path: nekopoi-src/NekopoiProvider/build/NekopoiProvider.cs3
+          name: tes-v7
+          path: tes-src/tes/build/tes.cs3
           if-no-files-found: error
