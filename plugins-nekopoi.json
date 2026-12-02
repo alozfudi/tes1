@@ -1,21 +1,21 @@
 [
   {
-    "url": "https://raw.githubusercontent.com/alozfudi/tes1/main/NekopoiProvider-v4.cs3",
+    "url": "https://raw.githubusercontent.com/alozfudi/tes1/main/NekopoiProvider-v5.cs3",
     "status": 1,
-    "version": 4,
+    "version": 5,
     "apiVersion": 1,
     "name": "NekopoiProvider",
     "internalName": "NekopoiProvider",
     "authors": [
       "Miku"
     ],
-    "description": "NekoPoi untuk CloudStream (build AnimeX v4).",
+    "description": "NekoPoi v5 dengan deteksi pemutar dan sumber cadangan.",
     "repositoryUrl": "https://github.com/alozfudi/tes1",
     "language": "id",
     "tvTypes": [
       "NSFW"
     ],
-    "fileSize": 42820,
-    "fileHash": "sha256-953734b5f45d609520f25a8a6f462ab8bb2902d44c8398dc0e3d3a88d8c44ecc"
+    "fileSize": 47819,
+    "fileHash": "sha256-17eb306fd7e389f2343528d096419832c5397e19871d8aaa323431991693628a"
   }
 ]
