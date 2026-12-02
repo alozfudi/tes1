@@ -1,8 +1,0 @@
-{
-  "name": "tes1 - NekoPoi",
-  "description": "NekoPoi untuk CloudStream",
-  "manifestVersion": 1,
-  "pluginLists": [
-    "https://raw.githubusercontent.com/alozfudi/tes1/main/plugins-nekopoi.json"
-  ]
-}
