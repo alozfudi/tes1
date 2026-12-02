@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - NekoPoi-v5-source.zip
+      - NekoPoi-v6-source.zip
       - .github/workflows/build-nekopoi.yml
 permissions:
   contents: read
@@ -23,12 +23,12 @@ jobs:
           packages: platforms;android-35
       - name: Build the NekoPoi extension
         run: |
-          unzip -q NekoPoi-v5-source.zip -d nekopoi-src
+          unzip -q NekoPoi-v6-source.zip -d nekopoi-src
           cd nekopoi-src
           bash ./gradlew :NekopoiProvider:make --no-daemon
           unzip -t NekopoiProvider/build/NekopoiProvider.cs3
       - uses: actions/upload-artifact@v4
         with:
-          name: NekopoiProvider-v5
+          name: NekopoiProvider-v6
           path: nekopoi-src/NekopoiProvider/build/NekopoiProvider.cs3
           if-no-files-found: error
