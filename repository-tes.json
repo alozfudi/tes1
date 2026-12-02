@@ -1,0 +1,8 @@
+{
+  "name": "tes",
+  "description": "tes",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/alozfudi/tes1/main/plugins-tes.json"
+  ]
+}

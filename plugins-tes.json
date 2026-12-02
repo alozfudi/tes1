@@ -1,0 +1,21 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/alozfudi/tes1/main/tes-v7.cs3",
+    "name": "tes",
+    "internalName": "tes",
+    "description": "tes",
+    "status": 1,
+    "version": 7,
+    "apiVersion": 1,
+    "authors": [
+      "Miku"
+    ],
+    "repositoryUrl": "https://github.com/alozfudi/tes1",
+    "language": "id",
+    "tvTypes": [
+      "NSFW"
+    ],
+    "fileSize": 48574,
+    "fileHash": "sha256-fd86c94997d3b21b49237abb59d356d4bdec1cb35b778d217c2c984342a35ad0"
+  }
+]
