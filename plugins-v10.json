@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/alozfudi/tes1/main/tes1-v10.cs3",
+    "status": 1,
+    "version": 10,
+    "apiVersion": 1,
+    "name": "tes1",
+    "internalName": "tes1",
+    "authors": [
+      "ANDonekey",
+      "Codex"
+    ],
+    "description": "tes1: browse by author from title recommendations.",
+    "repositoryUrl": "https://github.com/alozfudi/tes1",
+    "language": "zh",
+    "tvTypes": [
+      "NSFW"
+    ],
+    "fileSize": 37320,
+    "fileHash": "sha256-847166fa888273799b97ad565ac2183bee3173bd4bfb4fcb498eb04ba67d129b"
+  }
+]
