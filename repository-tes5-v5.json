@@ -1,0 +1,8 @@
+{
+  "name": "tes5 v5",
+  "manifestVersion": 1,
+  "description": "CloudStream extension repository",
+  "pluginLists": [
+    "https://raw.githubusercontent.com/alozfudi/tes1/main/plugins-tes5-v5.json"
+  ]
+}

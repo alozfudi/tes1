@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/alozfudi/tes1/main/tes5-v5.cs3",
+    "status": 1,
+    "version": 5,
+    "apiVersion": 1,
+    "name": "tes5",
+    "internalName": "tes5",
+    "authors": [
+      "luck731",
+      "Codex"
+    ],
+    "description": "Pembaruan domain dan rute katalog. Source: https://github.com/alozfudi/tes1/blob/main/tes5-v5-source.zip",
+    "repositoryUrl": "https://github.com/alozfudi/tes1",
+    "language": "en",
+    "tvTypes": [
+      "NSFW"
+    ],
+    "fileSize": 24586,
+    "fileHash": "sha256-acd288d05abbe957ce6a1da822d4d97428478d02154b7b90d261bd2c4d6eb23a"
+  }
+]
