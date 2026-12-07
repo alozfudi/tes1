@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/alozfudi/tes1/main/tes5.cs3",
+    "status": 1,
+    "version": 1,
+    "apiVersion": 1,
+    "name": "tes5",
+    "internalName": "tes5",
+    "authors": [
+      "luck731",
+      "Codex"
+    ],
+    "description": "Filter artis dan tag. Source: https://github.com/alozfudi/tes1/blob/main/tes5-source.zip",
+    "repositoryUrl": "https://github.com/alozfudi/tes1",
+    "language": "en",
+    "tvTypes": [
+      "NSFW"
+    ],
+    "fileSize": 21029,
+    "fileHash": "sha256-b9de37d039df1d2b34a8035c4f8827108d46c7f60d573e148b9ef19ac51dfcd2"
+  }
+]
