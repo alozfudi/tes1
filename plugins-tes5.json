@@ -1,8 +1,8 @@
 [
   {
-    "url": "https://raw.githubusercontent.com/alozfudi/tes1/main/tes5.cs3",
+    "url": "https://raw.githubusercontent.com/alozfudi/tes1/main/tes5-v2.cs3",
     "status": 1,
-    "version": 1,
+    "version": 2,
     "apiVersion": 1,
     "name": "tes5",
     "internalName": "tes5",
@@ -10,13 +10,13 @@
       "luck731",
       "Codex"
     ],
-    "description": "Filter artis dan tag. Source: https://github.com/alozfudi/tes1/blob/main/tes5-source.zip",
+    "description": "Status HTTP beranda, cache sementara, filter artis dan tag. Source: https://github.com/alozfudi/tes1/blob/main/tes5-v2-source.zip",
     "repositoryUrl": "https://github.com/alozfudi/tes1",
     "language": "en",
     "tvTypes": [
       "NSFW"
     ],
-    "fileSize": 21029,
-    "fileHash": "sha256-b9de37d039df1d2b34a8035c4f8827108d46c7f60d573e148b9ef19ac51dfcd2"
+    "fileSize": 22435,
+    "fileHash": "sha256-c43fa45fdc38653daf85e5ad8a91b619d64bdb80c95eef5ef1a4467e312fe36b"
   }
 ]
