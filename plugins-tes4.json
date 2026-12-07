@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/alozfudi/tes1/main/tes4.cs3",
+    "status": 1,
+    "version": 1,
+    "apiVersion": 1,
+    "name": "tes4",
+    "internalName": "tes4",
+    "authors": [
+      "Coxju, megix",
+      "Codex"
+    ],
+    "description": "Filter artis dan tag. Source: https://github.com/alozfudi/tes1/blob/main/tes4-source.zip",
+    "repositoryUrl": "https://github.com/alozfudi/tes1",
+    "language": "en",
+    "tvTypes": [
+      "NSFW"
+    ],
+    "fileSize": 20504,
+    "fileHash": "sha256-3f73b7d664f614eef86e2cce3465d331889c1de6c12f687e46e59ca7c6a216f1"
+  }
+]
