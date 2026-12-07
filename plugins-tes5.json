@@ -1,8 +1,8 @@
 [
   {
-    "url": "https://raw.githubusercontent.com/alozfudi/tes1/main/tes5-v3.cs3",
+    "url": "https://raw.githubusercontent.com/alozfudi/tes1/main/tes5-v4.cs3",
     "status": 1,
-    "version": 3,
+    "version": 4,
     "apiVersion": 1,
     "name": "tes5",
     "internalName": "tes5",
@@ -10,13 +10,13 @@
       "luck731",
       "Codex"
     ],
-    "description": "Refresh beranda bertahap dan judul katalog. Source: https://github.com/alozfudi/tes1/blob/main/tes5-v3-source.zip",
+    "description": "Perbaikan pencarian dan cache kata kunci. Source: https://github.com/alozfudi/tes1/blob/main/tes5-v4-source.zip",
     "repositoryUrl": "https://github.com/alozfudi/tes1",
     "language": "en",
     "tvTypes": [
       "NSFW"
     ],
-    "fileSize": 23402,
-    "fileHash": "sha256-f0fa53a128a3cb13399de9fdd5ce3d12e2fd792f58b33fba6f0169b21de65ddd"
+    "fileSize": 24404,
+    "fileHash": "sha256-144e6b7d57c26e673742c686f7d31b3d14f79b98ca7c4d61d7b2ac65a1e16541"
   }
 ]

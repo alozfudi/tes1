@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/alozfudi/tes1/main/tes5-v4.cs3",
+    "status": 1,
+    "version": 4,
+    "apiVersion": 1,
+    "name": "tes5",
+    "internalName": "tes5",
+    "authors": [
+      "luck731",
+      "Codex"
+    ],
+    "description": "Perbaikan pencarian dan cache kata kunci. Source: https://github.com/alozfudi/tes1/blob/main/tes5-v4-source.zip",
+    "repositoryUrl": "https://github.com/alozfudi/tes1",
+    "language": "en",
+    "tvTypes": [
+      "NSFW"
+    ],
+    "fileSize": 24404,
+    "fileHash": "sha256-144e6b7d57c26e673742c686f7d31b3d14f79b98ca7c4d61d7b2ac65a1e16541"
+  }
+]
