@@ -1,14 +1,14 @@
 [
   {
-    "url": "https://raw.githubusercontent.com/alozfudi/tes1/main/tes6-v3.cs3",
+    "url": "https://raw.githubusercontent.com/alozfudi/tes1/main/tes6-v4.cs3",
     "status": 1,
-    "version": 3,
+    "version": 4,
     "name": "tes6",
     "internalName": "tes6",
     "authors": [
       "Phisher98"
     ],
-    "fileSize": 339048,
+    "fileSize": 339618,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "id",
     "tvTypes": [
@@ -19,7 +19,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/idlix.png",
     "apiVersion": 1,
-    "fileHash": "sha256-7d193bac9014633b09a85563a92b7358a33ca70c8111faf989079695bf0118c4",
-    "description": "IDLIX z4 • Perbaikan poster Trending. Adaptasi Phisher98 v30. Jangan aktifkan bersamaan dengan IdlixProvider asli."
+    "fileHash": "sha256-ba4d66b10a80c9b7079b6375a4e6d0cf5057ac1b5c2400f85cc140e34808c948",
+    "description": "IDLIX z4 • Coba ulang sekali jika koneksi pemutaran terganggu. Adaptasi Phisher98 v40. Jangan aktifkan bersamaan dengan IdlixProvider asli."
   }
 ]
