@@ -1,0 +1,8 @@
+{
+  "name": "tes6",
+  "description": "IDLIX z4 · adaptasi IdlixProvider v30 dari Phisher98",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/alozfudi/tes1/main/plugins-tes6.json"
+  ]
+}

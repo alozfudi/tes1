@@ -1,0 +1,25 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/alozfudi/tes1/main/tes6-v1.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "tes6",
+    "internalName": "tes6",
+    "authors": [
+      "Phisher98"
+    ],
+    "fileSize": 337986,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "id",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime",
+      "AsianDrama"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/idlix.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-071b8b75bb95c228ece5bc1aaae99552b193816cd7c1c307ad2a16af45eaa9b5",
+    "description": "IDLIX z4 • adaptasi Phisher98 v30. Jangan aktifkan bersamaan dengan IdlixProvider asli."
+  }
+]
